@@ -4,7 +4,7 @@
 
 {
     "name": "Service",
-    "version": "14.0.2.10.1",
+    "version": "14.0.2.10.2",
     "website": "https://simetri-sinergi.id",
     "author": "OpenSynergy Indonesia, PT. Simetri Sinergi Indonesia",
     "license": "AGPL-3",
