@@ -1,6 +1,6 @@
 # Delete Service Quotation
 
-> **Module:** ssi_service_quotation\
+> **Module:** `ssi_service_quotation`\
 > **Model:** `service.quotation`\
 > **Menu:** Service > Quotations\
 > **Actor:** user in group `Service Quotation - User`\
