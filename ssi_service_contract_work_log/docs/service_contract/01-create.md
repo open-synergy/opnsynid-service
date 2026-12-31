@@ -1,6 +1,6 @@
 # Create Service Contract
 
-> **Module:** ssi_service_contract_work_log\
+> **Module:** `ssi_service_contract_work_log`\
 > **Extends:** ssi_service — model `service.contract`, aksi `01-create`
 
 ## Additional Fields
