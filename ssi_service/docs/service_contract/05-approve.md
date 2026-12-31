@@ -1,6 +1,6 @@
 # Approve Service Contract
 
-> **Module:** ssi_service\
+> **Module:** `ssi_service`\
 > **Model:** `service.contract`\
 > **Menu:** Service > Contracts\
 > **Actor:** user in group `Service Contract - Validator`\
