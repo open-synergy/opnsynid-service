@@ -26,7 +26,7 @@ addon | version | maintainers | summary
 [ssi_service_operating_unit](ssi_service_operating_unit/) | 14.0.1.0.2 |  | Service Contract + Operating Unit
 [ssi_service_project](ssi_service_project/) | 14.0.2.0.3 |  | Service Contract - Project Integration
 [ssi_service_quality_control](ssi_service_quality_control/) | 14.0.1.0.1 |  | Service - Quality Control Integration
-[ssi_service_quotation](ssi_service_quotation/) | 14.0.1.16.1 |  | Service Quotation
+[ssi_service_quotation](ssi_service_quotation/) | 14.0.1.16.2 |  | Service Quotation
 [ssi_service_quotation_custom_information](ssi_service_quotation_custom_information/) | 14.0.1.0.1 |  | Service Quotation + Custom Information Integration
 [ssi_service_quotation_documenso_signing](ssi_service_quotation_documenso_signing/) | 14.0.2.0.1 |  | Service Quotation - Documenso Signing Integration
 [ssi_service_quotation_lead](ssi_service_quotation_lead/) | 14.0.1.0.2 |  | Service Quotation - Lead Integration
