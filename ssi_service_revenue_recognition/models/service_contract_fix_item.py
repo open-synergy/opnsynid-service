@@ -147,13 +147,15 @@ class ServiceContractFixItem(models.Model):
         )
         manual_field = self.env.ref(xmlid, raise_if_not_found=False)
         if not manual_field:
-            error_message = _(
-                """
+            error_message = (
+                _(
+                    """
 Context: Create Performance Obligation from service contract fix item
 Database ID: %s
 Problem: Fulfillment field reference "%s" was not found
 Solution: Make sure module ssi_revenue_recognition is installed and up to date
 """
+                )
                 % (self.id, xmlid)
             )
             raise UserError(error_message)

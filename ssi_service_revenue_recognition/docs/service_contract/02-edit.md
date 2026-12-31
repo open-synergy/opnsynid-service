@@ -1,6 +1,6 @@
 # Edit Service Contract
 
-> **Module:** ssi_service_revenue_recognition\
+> **Module:** `ssi_service_revenue_recognition`\
 > **Extends:** ssi_service — model `service.contract`, aksi `02-edit`\
 > **Inline Actions:** `action_create_pob` (gear icon button on the Items table),
 > `action_lock_budget` (Lock Budget), `action_unlock_budget` (Unlock Budget)
