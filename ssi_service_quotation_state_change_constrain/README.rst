@@ -7,6 +7,14 @@ Service Contract + State Change Constrain Integration
 =====================================================
 
 
+Work Instruction
+================
+
+* `Create Service Quotation <docs/service_quotation/index.html>`_
+* `Confirm Service Quotation <docs/service_quotation/index.html>`_
+* `Approve Service Quotation <docs/service_quotation/index.html>`_
+
+
 Installation
 ============
 
