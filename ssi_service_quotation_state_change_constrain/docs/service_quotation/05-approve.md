@@ -1,6 +1,6 @@
 # Approve Service Quotation
 
-> **Module:** ssi_service_quotation_state_change_constrain\
+> **Module:** `ssi_service_quotation_state_change_constrain`\
 > **Extends:** ssi_service_quotation — model `service.quotation`, aksi `05-approve`
 
 ## Modified Validation
