@@ -271,102 +271,101 @@
                                         widget="many2many_tags"
                                         invisible="1"
                                     />
-                                <field name="detail_ids" colspan="2" nolabel="1">
-                                    <tree>
-                                        <field name="sequence" widget="handle" />
-                                        <field name="product_id" invisible="1" />
-                                        <field name="name" />
-                                        <field name="account_id" />
-                                        <field name="currency_id" invisible="1" />
-                                        <field name="pricelist_id" invisible="1" />
-                                        <field name="price_unit" />
-                                        <field name="uom_quantity" string="Quantity" />
-                                        <field name="uom_id" />
-                                        <field name="quantity" invisible="1" />
-                                        <field name="price_subtotal" />
-                                        <field name="tax_ids" widget="many2many_tags" />
-                                        <field name="price_tax" />
-                                        <field name="price_total" />
-                                    </tree>
-                                    <form>
-                                        <header />
-                                        <sheet>
+                            </group>
+                            <field name="detail_ids" nolabel="1">
+                                <tree>
+                                    <field name="sequence" widget="handle" />
+                                    <field name="product_id" invisible="1" />
+                                    <field name="name" />
+                                    <field name="account_id" />
+                                    <field name="currency_id" invisible="1" />
+                                    <field name="pricelist_id" invisible="1" />
+                                    <field name="price_unit" />
+                                    <field name="uom_quantity" string="Quantity" />
+                                    <field name="uom_id" />
+                                    <field name="quantity" invisible="1" />
+                                    <field name="price_subtotal" />
+                                    <field name="tax_ids" widget="many2many_tags" />
+                                    <field name="price_tax" />
+                                    <field name="price_total" />
+                                </tree>
+                                <form>
+                                    <header />
+                                    <sheet>
+                                        <group
+                                                name="fix_item_2_1_1"
+                                                colspan="4"
+                                                col="2"
+                                            >
                                             <group
-                                                    name="fix_item_2_1_1"
-                                                    colspan="4"
+                                                    name="fix_item_2_1_1_1"
+                                                    colspan="1"
                                                     col="2"
                                                 >
-                                                <group
-                                                        name="fix_item_2_1_1_1"
-                                                        colspan="1"
-                                                        col="2"
-                                                    >
-                                                    <field name="sequence" />
-                                                    <field
-                                                            name="product_id"
-                                                            domain="['|',('id','in',parent.fix_item_allowed_product_ids),('categ_id','in',parent.fix_item_allowed_product_categ_ids)]"
-                                                        />
-                                                    <field name="name" />
-                                                    <field name="usage_id" />
-                                                    <field name="account_id" />
-                                                </group>
-                                                <group
-                                                        name="fix_item_2_1_2"
-                                                        colspan="1"
-                                                        col="2"
-                                                    >
-                                                    <field
-                                                            name="allowed_uom_ids"
-                                                            widget="many2many_tags"
-                                                            invisible="1"
-                                                        />
-                                                    <label
-                                                            for="uom_quantity"
-                                                            string="Quantity"
-                                                        />
-                                                    <div>
-                                                        <field
-                                                                name="uom_quantity"
-                                                                class="oe_inline"
-                                                            />
-                                                        <field
-                                                                name="uom_id"
-                                                                domain="[('id','in',allowed_uom_ids)]"
-                                                                attrs="{'required':[('product_id','!=',False)]}"
-                                                                class="oe_inline"
-                                                            />
-                                                    </div>
-                                                    <field
-                                                            name="quantity"
-                                                            invisible="1"
-                                                        />
-                                                    <field
-                                                            name="currency_id"
-                                                            force_save="1"
-                                                        />
-                                                    <field
-                                                            name="allowed_pricelist_ids"
-                                                            widget="many2many_tags"
-                                                            invisible="1"
-                                                        />
-                                                    <field
-                                                            name="pricelist_id"
-                                                            domain="[('id','in',allowed_pricelist_ids)]"
-                                                            force_save="1"
-                                                        />
-                                                    <field name="price_unit" />
-                                                    <field name="price_subtotal" />
-                                                    <field
-                                                            name="tax_ids"
-                                                            widget="many2many_tags"
-                                                        />
-                                                    <field name="price_tax" />
-                                                    <field name="price_total" />
-                                                </group>
+                                                <field name="sequence" />
+                                                <field
+                                                        name="product_id"
+                                                        domain="['|',('id','in',parent.fix_item_allowed_product_ids),('categ_id','in',parent.fix_item_allowed_product_categ_ids)]"
+                                                    />
+                                                <field name="name" />
+                                                <field name="usage_id" />
+                                                <field name="account_id" />
                                             </group>
-                                        </sheet>
-                                    </form>
-                                </field>
+                                            <group
+                                                    name="fix_item_2_1_2"
+                                                    colspan="1"
+                                                    col="2"
+                                                >
+                                                <field
+                                                        name="allowed_uom_ids"
+                                                        widget="many2many_tags"
+                                                        invisible="1"
+                                                    />
+                                                <label
+                                                        for="uom_quantity"
+                                                        string="Quantity"
+                                                    />
+                                                <div>
+                                                    <field
+                                                            name="uom_quantity"
+                                                            class="oe_inline"
+                                                        />
+                                                    <field
+                                                            name="uom_id"
+                                                            domain="[('id','in',allowed_uom_ids)]"
+                                                            attrs="{'required':[('product_id','!=',False)]}"
+                                                            class="oe_inline"
+                                                        />
+                                                </div>
+                                                <field name="quantity" invisible="1" />
+                                                <field
+                                                        name="currency_id"
+                                                        force_save="1"
+                                                    />
+                                                <field
+                                                        name="allowed_pricelist_ids"
+                                                        widget="many2many_tags"
+                                                        invisible="1"
+                                                    />
+                                                <field
+                                                        name="pricelist_id"
+                                                        domain="[('id','in',allowed_pricelist_ids)]"
+                                                        force_save="1"
+                                                    />
+                                                <field name="price_unit" />
+                                                <field name="price_subtotal" />
+                                                <field
+                                                        name="tax_ids"
+                                                        widget="many2many_tags"
+                                                    />
+                                                <field name="price_tax" />
+                                                <field name="price_total" />
+                                            </group>
+                                        </group>
+                                    </sheet>
+                                </form>
+                            </field>
+                            <group name="fix_item_2_2" colspan="4" col="2">
                                 <field name="amount_untaxed" />
                                 <field name="amount_tax" />
                                 <field name="amount_total" />

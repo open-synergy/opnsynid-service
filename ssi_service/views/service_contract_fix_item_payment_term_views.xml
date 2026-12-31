@@ -64,7 +64,7 @@
     <field name="mode">primary</field>
     <field name="arch" type="xml">
         <tree create="false" edit="false" delete="false">
-            <field name="sequence" invisible="1" />
+            <field name="sequence" widget="handle" />
             <field name="service_id" />
             <field name="partner_id" />
             <field name="name" />
