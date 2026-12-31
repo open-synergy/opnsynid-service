@@ -1,6 +1,6 @@
 # Approve Service Contract
 
-> **Module:** ssi_service_project\
+> **Module:** `ssi_service_project`\
 > **Extends:** ssi_service — model `service.contract`, aksi `05-approve`
 
 ## Additional Post-Condition
