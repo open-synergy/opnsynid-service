@@ -3,8 +3,13 @@
 # License LGPL-3.0 or later (http://www.gnu.org/licenses/lgpl).
 import logging
 
+from openupgradelib import openupgrade
 
-def migrate(cr, version):
+_logger = logging.getLogger(__name__)
+
+
+@openupgrade.migrate()
+def migrate(env, version):
     """Backfill ``project.project`` name/code from their contract.
 
     For every ``project.project`` created by an auto-create-project
@@ -12,15 +17,13 @@ def migrate(cr, version):
     project's ``name``/``code`` so pre-existing projects match the
     naming produced by :meth:`_prepare_project_data`.
 
-    :param cr: database cursor
-    :param version: previously installed module version, or a falsy
-        value on a fresh install (in which case this is a no-op)
+    :param env: the migration environment
+    :param version: previously installed module version; the
+        decorator skips the script on a fresh install
+    :return: nothing; updates ``project_project`` rows
     """
-    if not version:
-        return
-    logger = logging.getLogger(__name__)
-    logger.info("Updating project_project...")
-    cr.execute(
+    rows = openupgrade.logged_query(
+        env.cr,
         """
     UPDATE
         project_project pr
@@ -31,6 +34,6 @@ def migrate(cr, version):
     WHERE
         pr.id = sr.project_id AND
         sr.auto_create_project IS true;
-    """
+    """,
     )
-    logger.info("Successfully updated project_project tables")
+    _logger.info("Updated name/code on %s project_project row(s).", rows)
