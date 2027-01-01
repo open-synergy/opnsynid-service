@@ -1,6 +1,6 @@
 # Create Service Quotation
 
-> **Module:** ssi_service_quotation_risk_analysis_lead\
+> **Module:** `ssi_service_quotation_risk_analysis_lead`\
 > **Extends:** ssi_service_quotation — model `service.quotation`, aksi `01-create`
 
 ## Additional Pre-Condition
