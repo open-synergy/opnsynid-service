@@ -129,6 +129,19 @@ odoo.define("ssi_service_revenue_recognition.service_contract_tour", function (
             // Modified Flow — Contract Items tab is the default
             // active tab, no tab click needed for the gear button.
             {
+                // Precondition gate: the PoB cell (the many2one cell
+                // right before the gear button) is empty, so the gate
+                // after the click can only pass because of that click.
+                content: "PoB cell of the fix item row is empty",
+                trigger:
+                    ".o_field_widget[name='fix_item_ids'] " +
+                    ".o_data_row:contains(TOUR RR Product) " +
+                    "td.o_list_many2one:has(+ td.o_list_button):empty",
+                run: function () {
+                    // Assertion only.
+                },
+            },
+            {
                 content: "Click Create PoB on the fix item row",
                 trigger:
                     ".o_field_widget[name='fix_item_ids'] " +
@@ -136,18 +149,16 @@ odoo.define("ssi_service_revenue_recognition.service_contract_tour", function (
                     "button[name='action_create_pob']",
             },
             {
-                // Gate: Odoo 14 disables a type="object" button
-                // synchronously on click and only re-enables it once
-                // the full RPC + form reload cycle completes
-                // (patterns.md §M/§P) — this cannot be true before
-                // the click finishes its round trip, regardless of
-                // whether a Performance Obligation was actually
-                // created (no value is asserted here).
+                // Gate: this button sits inside the sheet, so Odoo 14
+                // never disables it while the RPC runs. Wait for data
+                // instead: "pob_id" is a non-stored compute, so its
+                // cell is only filled once action_create_pob is done
+                // and the form has reloaded (no value is asserted).
                 content: "Create PoB finished",
                 trigger:
                     ".o_field_widget[name='fix_item_ids'] " +
                     ".o_data_row:contains(TOUR RR Product) " +
-                    "button[name='action_create_pob']:enabled",
+                    "td.o_list_many2one:has(+ td.o_list_button):not(:empty)",
                 run: function () {
                     // Assertion only.
                 },
@@ -162,7 +173,9 @@ odoo.define("ssi_service_revenue_recognition.service_contract_tour", function (
             },
             {
                 content: "Lock Budget button is displayed",
-                trigger: ".o_form_view button[name='action_lock_budget']:enabled",
+                trigger:
+                    ".o_notebook .tab-pane.active " +
+                    "button[name='action_lock_budget']:visible",
                 run: function () {
                     // Assertion only.
                 },
@@ -172,11 +185,13 @@ odoo.define("ssi_service_revenue_recognition.service_contract_tour", function (
                 trigger: ".o_form_view button[name='action_lock_budget']",
             },
             {
-                // Gate: Unlock Budget only becomes visible once
-                // lock_budget flips to True — it cannot be visible
-                // before Lock Budget is clicked.
+                // Gate: Unlock Budget is invisible while lock_budget
+                // is False, so it only appears after the click on Lock
+                // Budget has been saved and the form reloaded.
                 content: "Unlock Budget button is now displayed",
-                trigger: ".o_form_view button[name='action_unlock_budget']:enabled",
+                trigger:
+                    ".o_notebook .tab-pane.active " +
+                    "button[name='action_unlock_budget']:visible",
                 run: function () {
                     // Assertion only.
                 },
