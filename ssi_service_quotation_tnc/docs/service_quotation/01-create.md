@@ -1,6 +1,6 @@
 # Create Service Quotation
 
-> **Module:** ssi_service_quotation_tnc\
+> **Module:** `ssi_service_quotation_tnc`\
 > **Extends:** ssi_service_quotation — model `service.quotation`, aksi `01-create`\
 > **Inline Actions:** `action_generate_tnc` (Generate T&C)
 
