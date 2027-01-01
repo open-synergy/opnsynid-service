@@ -1,6 +1,6 @@
 # Create Service Quotation
 
-> **Module:** ssi_service_quotation_operating_unit\
+> **Module:** `ssi_service_quotation_operating_unit`\
 > **Extends:** ssi_service_quotation — model `service.quotation`, aksi `01-create`
 
 ## Additional Fields
