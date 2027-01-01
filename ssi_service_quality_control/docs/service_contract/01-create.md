@@ -1,6 +1,6 @@
 # Create Service Contract
 
-> **Module:** ssi_service_quality_control\
+> **Module:** `ssi_service_quality_control`\
 > **Extends:** ssi_service — model `service.contract`, aksi `01-create`\
 > **Inline Actions:** `action_create_qc_worksheet` (Create Worksheet From Set)
 
