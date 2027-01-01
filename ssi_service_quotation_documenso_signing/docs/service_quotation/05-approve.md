@@ -1,6 +1,6 @@
 # Approve Service Quotation
 
-> **Module:** ssi_service_quotation_documenso_signing
+> **Module:** `ssi_service_quotation_documenso_signing`
 >
 > **Extends:** ssi_service_quotation — model `service.quotation`, aksi `05-approve`
 

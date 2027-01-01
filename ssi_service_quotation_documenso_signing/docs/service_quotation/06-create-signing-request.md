@@ -1,6 +1,6 @@
 # Create Signing Request for Service Quotation
 
-> **Module:** ssi_service_quotation_documenso_signing\
+> **Module:** `ssi_service_quotation_documenso_signing`\
 > **Model:** `service.quotation`\
 > **Menu:** Service > Quotations\
 > **Actor:** user in group `Service Quotation - User`\
