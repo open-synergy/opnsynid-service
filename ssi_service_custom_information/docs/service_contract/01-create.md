@@ -1,6 +1,6 @@
 # Create Service Contract
 
-> **Module:** ssi_service_custom_information\
+> **Module:** `ssi_service_custom_information`\
 > **Extends:** ssi_service — model `service.contract`, aksi `01-create`\
 > **Inline Actions:** `action_reload_custom_info_template` (Template),
 > `action_reload_custom_info` (Custom Info)
