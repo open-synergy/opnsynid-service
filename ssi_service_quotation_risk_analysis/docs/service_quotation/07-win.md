@@ -1,6 +1,6 @@
 # Mark Service Quotation as Win
 
-> **Module:** ssi_service_quotation_risk_analysis\
+> **Module:** `ssi_service_quotation_risk_analysis`\
 > **Extends:** ssi_service_quotation — model `service.quotation`, aksi `07-win`
 
 ## Additional Post-Condition
